@@ -1,16 +1,14 @@
-## Hi there 👋
+Hi, I'm Kushagra.
 
-<!--
-**kushagra0921/kushagra0921** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Electronics and Computer Science @ KIIT, Bhubaneswar (2029).
 
-Here are some ideas to get you started:
+Focus: embedded systems, ESP32, wireless sensing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects (documentation in progress):
+- ESP32 ultrasonic intrusion detection system
+- Distributed wireless sensor system (ESP32 + NRF24L01)
+- RHYTHMKEY: rhythm-based access control (ESP32 + microphone)
+
+Tools: C, Python, Arduino IDE, VS Code.
+
+Contact: kus.narayan.singh@gmail.com
